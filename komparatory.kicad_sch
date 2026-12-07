@@ -4605,7 +4605,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0bd4ad15-a13d-4122-99b5-306e77cce682")
 		(property "Reference" "Q1"
 			(at 138.43 40.1319 0)
@@ -4619,7 +4618,7 @@
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 138.43 42.6719 0)
+			(at 136.652 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5869,10 +5868,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "33b31e35-55d5-4bc8-8146-70df178e2803")
 		(property "Reference" "U4"
-			(at 135.89 113.538 0)
+			(at 136.144 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5882,7 +5880,7 @@
 			)
 		)
 		(property "Value" "LM393"
-			(at 135.89 116.078 0)
+			(at 136.398 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8421,8 +8419,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 78.232 121.412 0)
+		(property "Value" "100n"
+			(at 76.454 122.174 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
