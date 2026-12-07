@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -60,7 +76,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|134554600|98255000|95e70424-1b91-496e-a3e5-ef91b6d1f755|a2992295-f990-45cf-849a-f7cedd9dbb66",
+          ""
+        ],
+        [
+          "silk_edge_clearance|118950000|81750000|c6e70322-5020-4fa7-9cf7-e3a062371eac|80dc89ca-71e1-4352-a9cb-57ed97f20e0b",
+          ""
+        ],
+        [
+          "silk_edge_clearance|153950000|114221400|c6e70322-5020-4fa7-9cf7-e3a062371eac|2f857e1a-7755-48e3-9aca-911c957861e1",
+          ""
+        ],
+        [
+          "silk_edge_clearance|153950000|89278600|c6e70322-5020-4fa7-9cf7-e3a062371eac|c17be171-f6dd-4774-a806-b8c30bd44e31",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -646,7 +679,7 @@
         "uuid": "0a83c67f-8b58-4cc0-907e-9e903719446d"
       }
     ],
-    "used_designators": "D1-2,#PWR2,#PWR6,#PWR15-16,#PWR18,#PWR21-22,#PWR24,#PWR31-34,R3,R9-12,RV1,C3,C6,Q1-2,U5",
+    "used_designators": "D1-2,#PWR2,#PWR6,#PWR15-16,#PWR18,#PWR21-22,#PWR24,#PWR31-35,R3,R9-12,RV1,C3,C6,Q1-2,U5",
     "variants": []
   },
   "sheets": [

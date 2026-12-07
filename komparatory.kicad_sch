@@ -4481,6 +4481,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 159.258 61.976 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a8d11a2-3a23-4148-a660-534681951337")
+		(property "Reference" "#PWR035"
+			(at 152.908 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 155.194 61.9759 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 159.258 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 159.258 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 159.258 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7fee00f-8e10-4bb5-9599-f99e5062df5b")
+		)
+		(instances
+			(project "komparatory"
+				(path "/0a83c67f-8b58-4cc0-907e-9e903719446d"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:AO3401A")
 		(at 132.08 41.402 0)
 		(unit 1)
@@ -6888,7 +6967,7 @@
 				)
 			)
 		)
-		(property "Value" "+12V_"
+		(property "Value" "+12V"
 			(at 122.174 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8117,7 +8196,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DE9_Pins_MountingHoles"
+		(property "Value" "MHDR-09MNS-A1"
 			(at 222.25 117.0939 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8454,7 +8533,7 @@
 		(fields_autoplaced yes)
 		(uuid "be6daa85-81f5-4f0f-a3d9-b62ddd5e4ede")
 		(property "Reference" "J2"
-			(at 221.234 67.9449 0)
+			(at 220.98 67.9449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8464,8 +8543,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1731070096"
-			(at 221.234 70.4849 0)
+		(property "Value" "MHCDR7W2P4"
+			(at 220.98 70.4849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8653,7 +8732,7 @@
 		(fields_autoplaced yes)
 		(uuid "c435df00-a7a8-4787-a1e2-cd699e76f376")
 		(property "Reference" "U3"
-			(at 38.608 24.384 0)
+			(at 38.608 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8662,8 +8741,8 @@
 				)
 			)
 		)
-		(property "Value" "L78L05_SOT89"
-			(at 38.608 26.924 0)
+		(property "Value" "DI78L05UAB"
+			(at 38.608 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
