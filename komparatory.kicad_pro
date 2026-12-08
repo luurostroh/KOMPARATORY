@@ -82,7 +82,15 @@
           ""
         ],
         [
-          "silk_edge_clearance|118950000|81750000|c6e70322-5020-4fa7-9cf7-e3a062371eac|80dc89ca-71e1-4352-a9cb-57ed97f20e0b",
+          "lib_footprint_mismatch|132690000|101794882|a2992295-f990-45cf-849a-f7cedd9dbb66|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|144059600|101750350|95e70424-1b91-496e-a3e5-ef91b6d1f755|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "unconnected_items|144208669|53160000|F.Cu|4|3ee2d4a1-1b5c-408c-9f01-836eca240217|905389e4-1994-461f-af3d-f9d055cdb409",
           ""
         ]
       ],
@@ -737,6 +745,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -749,7 +765,7 @@
         "uuid": "0a83c67f-8b58-4cc0-907e-9e903719446d"
       }
     ],
-    "used_designators": "C7,#PWR36",
+    "used_designators": "#PWR5,#PWR10,#PWR19-20,#PWR22,#PWR28,#PWR31,#PWR37-40,U5,R5-6,R13,C4,C8",
     "variants": []
   },
   "sheets": [
